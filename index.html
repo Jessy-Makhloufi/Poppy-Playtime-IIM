@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Eater&family=Frijole&family=Special+Elite&display=swap" rel="stylesheet">
+    <title>Poppy Playtime</title>
+    <script src="main.js"></script>
+</head>
+<body class="body0">
+    <div class="langue_bouton"><button id="lg" class="langue"
+        onclick="langue_change()">
+    <img src="image/toggle_off.png" alt="change la langue"></button></div>
+    <nav class="tabs" aria-label="Navigation principale">
+        <button id="boutton1" type="button" class="tab-button" aria-current="page" onclick="tabSwitch('body1', 'combat', 'smoothFromRight', this)">Page Principale</button>
+        <button id="boutton2" type="button" class="tab-button1" onclick="tabSwitch('combat', 'body1', 'smoothFromLeft', this)">Page des Cartes</button>
+    </nav>
+    <div id="body1" class="body1">
+        <div class="présentation">
+            <h1>Poppy Playtime</h1>
+            <br>
+            <p id="p">Poppy Playtime, développer par Mob Entertainment était un jeu indépendant de type survival horror. Puis le studiois c'est dévellopper et aujoud'hui on peut considérer leur jeu comme des triple A</p>
+        </div>
+        <br><br><br><br><br><br><br>
+        <div class="bloc1">
+            <a href="les chapitre.html" alt="lien vers une page qui présente les chapitres" id="a">Des début à du jeux à aujourd'hui :</a>
+            <div class="sous_bloc1">
+                <p id="p1">L'idée de Poppy Playtime a été imaginée à l'origine par le directeur du jeu Isaac Christopherson,<br> déclarant que les gens appelaient la plupart des jeux d'horreur indépendants "Walking Simulators", donnant à MOB Games l'idée de " créer quelque chose avec un gameplay qui ne semble pas si banal,tout en restant excitant, terrifiant et unique.</p>
+                <img class="mob" src="image/poppy_playtime_Logo.png" alt="logo actuelle de mob game">
+            </div>
+        </div>
+        <br><br><br><br><br><br><br>
+        <div class="bloc2">
+            <a href="dev.html" alt="lien vers une page qui présente le studios de développement" id="a1">Mob Games Qui sont-il ?</a>
+            <div class="sous_bloc2">
+                <img class="mob" src="image/MOBGamesNewLogo.webp" alt="logo du studio de développement mob games">
+                <p id="p2">Mob Games a été fondée en 2015 par Seth et Zach Belanger sous le nom d'EnchantedMob,<br>se constituant rapidement une communauté de fans. Ils ont ensuite décidé de passer à l'étape supérieure<br>et d'ouvrir un bureau à Saint-Louis,dans le Missouri, aux États-Unis.Zach et Micah Preciado<br>de ZAMination les ont rejoints en tant que directeurs créatifs. D'autres animateurs ont également<br>intégré l'entreprise pour contribuer à concrétiser la vision de Seth et Zach.<br>Plus tard, la société a changé de nom pour devenir Mob Entertainment, marquant ainsi le début d'une nouvelle ère.</p>
+            </div>
+        </div>
+        <br><br><br><br><br><br><br>
+        <div class="bloc3">
+            <a href="musique.html" alt="lien vers " id="a2">Les Musique, les Partenariat et les Fan-Made :</a>
+            <div class="sous_bloc3">
+            <p id="p3">Poppy Playtime est un jeu d’horreur qui a créé une grande communauté de fans. La licence a notamment collaboré avec des influenceurs<br>et des artistes comme CG5, qui a réalisé des musiques inspirées de son univers, comme Sleep Well pour le chapitre 3 et Wrong Side Out pour le chapitre 5.<br>De leur côté, les fans créent aussi leurs propres chansons, animations, vidéos et théories autour des personnages et de l’histoire.<br>Cela montre que Poppy Playtime rassemble une communauté qui participe activement à faire vivre l’univers du jeu.</p>
+            <img width="300px" src="image/cg5.webp" alt="logo de CG5">
+            </div>
+        </div>
+        <br><br><br>
+    </div>
+    <div id="combat" class="combat" style="display: none;">
+        <div id="arene" class="arene">
+            <div class="joueur">
+                <div id="personnage1" class="personnages"></div>
+                <h1 id="m1" class="hp1">PV : 100</h1>
+            </div>
+            <div class="zone-boutons">
+                <div class="paire">
+                    <button id="b1" class="choix1" onclick="bouton_huggy('b1','b2','b3','b4','b5','b6')">Huggy Wuggy</button>
+                    <button id="b4" class="choix4" onclick="bouton_huggy1('b1','b2','b3','b4','b5','b6','pv')">Huggy Wuggy</button>
+                </div>
+                <div class="paire">
+                    <button id="b2" class="choix2" onclick="bouton_mommy('b1','b2','b3','b4','b5','b6')">Mommy Long Legs</button>
+                    <button id="b5" class="choix5" onclick="bouton_mommy1('b1','b2','b3','b4','b5','b6','pv')">Mommy Long Legs</button>
+                </div>
+                <div class="paire">
+                    <button id="b3" class="choix3" onclick="bouton_cat('b1','b2','b3','b4','b5','b6')">Cat Nap</button>
+                    <button id="b6" class="choix6" onclick="bouton_cat1('b1','b2','b3','b4','b5','b6','pv')">Cat Nap</button>
+                </div>
+                <div class="battle-actions">
+                    <button id="pv" class="battle" onclick="lancer()">Commencer le combat</button>
+                    <button id="rejouer" class="battle" type="button" onclick="rejouer()">Recommencer</button>
+                </div>
+            </div>
+            <div class="joueur">
+                <div id="personnage2" class="personnages"></div>
+                <h1 id="m2" class="hp">PV : 100</h1>
+            </div>
+        </div>
+        <h1 id="m3" class="info">Choisis deux personnages</h1>
+    </div>
+</body>
+<footer>
+    <br><br><br>
+    <p>contact :<br><br>jessy.makhloufi@edu.devinci.fr</p>
+    <a href="help.html" id="a3">Aide</a>
+    <br><br><br><br><br>
+</footer>
+</html>
